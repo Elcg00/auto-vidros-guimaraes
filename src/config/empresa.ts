@@ -57,7 +57,7 @@ export const empresa = {
   },
 
   // Endereço final do site (troque quando tiver domínio próprio)
-  siteUrl: "https://autovidrosguimaraes.vercel.app",
+  siteUrl: "https://autovidros-guimaraes.vercel.app",
 };
 
 /**

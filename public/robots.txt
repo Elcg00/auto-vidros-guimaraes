@@ -13,4 +13,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://autovidrosguimaraes.vercel.app/sitemap.xml
+Sitemap: https://autovidros-guimaraes.vercel.app/sitemap.xml

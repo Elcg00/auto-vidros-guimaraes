@@ -1,37 +1,37 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://autovidrosguimaraes.vercel.app/</loc>
+    <loc>https://autovidros-guimaraes.vercel.app/</loc>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://autovidrosguimaraes.vercel.app/servicos/troca-de-para-brisa</loc>
+    <loc>https://autovidros-guimaraes.vercel.app/servicos/troca-de-para-brisa</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://autovidrosguimaraes.vercel.app/servicos/reparo-de-trincas</loc>
+    <loc>https://autovidros-guimaraes.vercel.app/servicos/reparo-de-trincas</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://autovidrosguimaraes.vercel.app/servicos/vidros-laterais-e-traseiros</loc>
+    <loc>https://autovidros-guimaraes.vercel.app/servicos/vidros-laterais-e-traseiros</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://autovidrosguimaraes.vercel.app/servicos/polimento-de-vidros</loc>
+    <loc>https://autovidros-guimaraes.vercel.app/servicos/polimento-de-vidros</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://autovidrosguimaraes.vercel.app/servicos/vidros-para-caminhoes-e-vans</loc>
+    <loc>https://autovidros-guimaraes.vercel.app/servicos/vidros-para-caminhoes-e-vans</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://autovidrosguimaraes.vercel.app/servicos/atendimento-corporativo-frotas</loc>
+    <loc>https://autovidros-guimaraes.vercel.app/servicos/atendimento-corporativo-frotas</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>

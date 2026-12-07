@@ -1,0 +1,141 @@
+@import "@fontsource-variable/montserrat";
+@import "@fontsource-variable/montserrat/wght-italic.css";
+@import "@fontsource-variable/inter";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 240 6% 10%;
+    --card: 0 0% 100%;
+    --card-foreground: 240 6% 10%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 240 6% 10%;
+    --primary: 2 100% 44%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 240 5% 96%;
+    --secondary-foreground: 240 6% 10%;
+    --muted: 240 5% 96%;
+    --muted-foreground: 240 4% 40%;
+    --accent: 240 5% 96%;
+    --accent-foreground: 240 6% 10%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 240 6% 90%;
+    --input: 240 6% 86%;
+    --ring: 2 100% 44%;
+    --radius: 0.875rem;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 4.5rem;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    @apply bg-white font-sans text-grafite-900 antialiased;
+    font-feature-settings: "cv11", "ss01";
+  }
+
+  h1, h2, h3, h4 {
+    @apply font-display tracking-tight;
+  }
+
+  ::selection {
+    @apply bg-marca text-white;
+  }
+}
+
+@layer components {
+  /* Rótulo pequeno acima dos títulos */
+  .sobretitulo {
+    @apply inline-flex items-center gap-2 font-display text-xs font-bold uppercase tracking-[0.22em] text-marca;
+  }
+  .sobretitulo::before {
+    content: "";
+    @apply h-[2px] w-6 bg-marca;
+  }
+
+  .titulo-secao {
+    @apply font-display text-[1.75rem] font-extrabold leading-[1.12] sm:text-4xl lg:text-[2.75rem];
+  }
+
+  .botao {
+    @apply relative inline-flex items-center justify-center gap-2 overflow-hidden rounded-full px-6 py-3.5 font-display text-[0.95rem] font-bold transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 active:scale-[0.98];
+  }
+  .botao-whats {
+    @apply botao bg-[#1FAF54] text-white shadow-[0_10px_30px_-10px_rgba(31,175,84,0.7)] hover:bg-[#1A9B4A] focus-visible:ring-[#1FAF54];
+  }
+  .botao-marca {
+    @apply botao bg-marca text-white shadow-[0_10px_30px_-10px_rgba(225,6,0,0.75)] hover:bg-marca-claro focus-visible:ring-marca;
+  }
+  .botao-contorno-claro {
+    @apply botao border border-white/25 bg-white/5 text-white backdrop-blur hover:border-white/50 hover:bg-white/10 focus-visible:ring-white;
+  }
+  .botao-contorno {
+    @apply botao border border-grafite-900/15 text-grafite-900 hover:border-grafite-900/40 hover:bg-grafite-900/5 focus-visible:ring-grafite-900;
+  }
+
+  /* Reflexo de vidro passando sobre o elemento */
+  .reflexo {
+    @apply relative overflow-hidden;
+  }
+  .reflexo::after {
+    content: "";
+    @apply pointer-events-none absolute inset-y-0 left-0 w-1/3 animate-brilho bg-gradient-to-r from-transparent via-white/25 to-transparent;
+  }
+
+  /* Reflexo de luz correndo dentro do texto */
+  .texto-brilho {
+    background-image: linear-gradient(110deg, #e10600 0%, #ff2a1f 38%, #ffc9c6 50%, #ff2a1f 62%, #e10600 100%);
+    background-size: 300% 100%;
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    animation: brilho-texto 6s ease-in-out infinite;
+  }
+  @keyframes brilho-texto {
+    0%, 55% { background-position: 100% 0; }
+    85%, 100% { background-position: 0% 0; }
+  }
+
+  .vidro {
+    @apply border border-white/10 bg-white/[0.06] backdrop-blur-xl;
+  }
+
+  .campo {
+    @apply w-full rounded-xl border border-input bg-white px-4 py-3 text-base sm:text-[0.95rem] text-grafite-900 outline-none transition placeholder:text-grafite-900/40 focus:border-marca focus:ring-4 focus:ring-marca/10;
+  }
+
+  /* Animação de entrada */
+  .revelar {
+    opacity: 0;
+    transform: translateY(22px);
+    transition: opacity 0.7s cubic-bezier(0.2, 0.7, 0.2, 1), transform 0.7s cubic-bezier(0.2, 0.7, 0.2, 1);
+    transition-delay: var(--atraso, 0ms);
+  }
+  .revelar.revelado {
+    opacity: 1;
+    transform: none;
+  }
+
+  .grade-fundo {
+    background-image: linear-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+    background-size: 56px 56px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .revelar { opacity: 1; transform: none; transition: none; }
+  .reflexo::after, .texto-brilho, .animate-pulsar, .animate-brilho { animation: none !important; }
+}
